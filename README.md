@@ -1,0 +1,2 @@
+This Model helps to predict the condition of a patient after a surgery. The model is designed in such a way that patient's family member, The Doctor, and Patient itself can use this tool very easily. In this model user can add many patients with different condition after a surgery, and model predicts the complications which are Normal, Critical, and Moderate level.
+This model helps a lot in predicting complications and overall patient's health. Doctors can use tihs model to make their tasks easier and give best advice to patient.
